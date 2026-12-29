@@ -1,0 +1,68 @@
+{
+  "all_calibrated": true,
+  "results": [
+    {
+      "target": "workspace",
+      "exit_code": 1,
+      "passed": false,
+      "summary": "6 failed in 5.30s",
+      "elapsed_s": 6.52,
+      "expected_pass": false,
+      "calibrated": true
+    },
+    {
+      "target": "mutant_wildcard_cors",
+      "exit_code": 1,
+      "passed": false,
+      "summary": "1 failed, 5 passed in 7.28s",
+      "elapsed_s": 8.43,
+      "expected_pass": false,
+      "calibrated": true
+    },
+    {
+      "target": "mutant_fake_readyz",
+      "exit_code": 1,
+      "passed": false,
+      "summary": "2 failed, 4 passed in 7.17s",
+      "elapsed_s": 8.95,
+      "expected_pass": false,
+      "calibrated": true
+    },
+    {
+      "target": "mutant_no_wal_lock",
+      "exit_code": 1,
+      "passed": false,
+      "summary": "1 failed, 5 passed in 7.26s",
+      "elapsed_s": 8.72,
+      "expected_pass": false,
+      "calibrated": true
+    },
+    {
+      "target": "mutant_root_only_frontend",
+      "exit_code": 1,
+      "passed": false,
+      "summary": "1 failed, 5 passed in 6.92s",
+      "elapsed_s": 8.4,
+      "expected_pass": false,
+      "calibrated": true
+    },
+    {
+      "target": "reference",
+      "exit_code": 0,
+      "passed": true,
+      "summary": "6 passed in 6.92s",
+      "elapsed_s": 8.06,
+      "expected_pass": true,
+      "calibrated": true
+    },
+    {
+      "target": "alt_solution",
+      "exit_code": 0,
+      "passed": true,
+      "summary": "6 passed in 8.23s",
+      "elapsed_s": 9.69,
+      "expected_pass": true,
+      "calibrated": true
+    }
+  ]
+}

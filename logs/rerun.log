@@ -1,0 +1,12 @@
+CLAW_19019_DETERMINISTIC_CHECK: PASS
+AUDIT PASS | secrets=0 abspaths=0
+REPRO_CHECK PASS | run1_sha256=888f06f45bb2783b run2_sha256=888f06f45bb2783b identical=True
+PYTEST_REFERENCE: 6 passed, 0 failed (exit_code=0)
+CALIBRATION_TARGETS:
+  - workspace: exit_code=1 passed=false expected=false
+  - mutant_wildcard_cors: exit_code=1 passed=false expected=false
+  - mutant_fake_readyz: exit_code=1 passed=false expected=false
+  - mutant_no_wal_lock: exit_code=1 passed=false expected=false
+  - mutant_root_only_frontend: exit_code=1 passed=false expected=false
+  - reference: exit_code=0 passed=true expected=true
+  - alt_solution: exit_code=0 passed=true expected=true

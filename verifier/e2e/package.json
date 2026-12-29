@@ -1,0 +1,12 @@
+{
+  "name": "kb-search-verifier-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node kb_subpath.spec.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.1"
+  }
+}
